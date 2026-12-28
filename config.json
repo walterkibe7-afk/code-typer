@@ -1,0 +1,65 @@
+{
+  "app": "code",
+  "workspace": ".workspace",
+  "disableExtensions": true,
+  "maxChars": 500000,
+
+  "projects": [
+    "D:\\Web Designs\\HOSPITAL",
+    "D:\\Web Designs\\Travel Adventures Unlimited",
+    "D:\\Web Designs\\REAL PORTFOLIO"
+  ],
+
+  "typing": {
+    "chars_per_second": 4,
+    "seed": 20261218,
+    "word_pause_ms": 85,
+    "punct_pause_ms": 130,
+    "burst_chance": 0.05,
+    "burst_min_chars": 12,
+    "burst_max_chars": 40,
+    "burst_chars_per_second": 7,
+    "think_chance": 0.35,
+    "think_min_ms": 600,
+    "think_max_ms": 2400,
+    "tabSize": 4,
+    "countdownMs": 2400,
+    "target_minutes": 90
+  },
+
+  "typos": {
+    "probability_per_char": 0.015,
+    "kinds": ["adjacent", "double", "swap", "skip"],
+    "min_gap_chars": 90
+  },
+
+  "mouse": {
+    "enabled": true,
+    "focus_click": true,
+    "drift": true,
+    "speed_px_per_second": 1000,
+    "idle_min_ms": 7000,
+    "idle_max_ms": 10000,
+    "drift_radius_px": 200,
+    "pause_on_user_ms": 1200
+  },
+
+  "snippets": [
+    {
+      "source": "D:\\Programs\\AUTOMATION\\code-typer\\extension\\extension.js",
+      "file": "extension.js"
+    },
+    {
+      "source": "D:\\Programs\\MASTOR BETTOR\\rules\\rules-v3.ts",
+      "file": "rules-v3.ts"
+    },
+    {
+      "source": "D:\\Programs\\CREATOR TOOLKIT\\auto_transcribe.py",
+      "file": "auto_transcribe.py"
+    },
+    {
+      "source": "D:\\Programs\\DOWNLOADERS\\AutoYTDownloader.py",
+      "file": "AutoYTDownloader.py"
+    }
+  ]
+}

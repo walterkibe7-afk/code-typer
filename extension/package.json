@@ -1,0 +1,30 @@
+{
+  "name": "code-typer",
+  "displayName": "Code Typer",
+  "description": "Types a job handed to it by typer.py, character by character.",
+  "version": "1.0.0",
+  "publisher": "local",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "*",
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "code-typer.stop",
+        "title": "Code Typer: Stop Typing"
+      },
+      {
+        "command": "code-typer.run",
+        "title": "Code Typer: Run Pending Job"
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+# Generated typing workspace (output copies of queued projects)
+.workspace/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editor / OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
